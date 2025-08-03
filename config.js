@@ -116,7 +116,7 @@ var config = {
             alignment: 'left',
             hidden: false,
             title: '',
-            image: 'https://i.ibb.co/Vcf5r2zd/MEF-AAP-027-BAP-2025-08-03-11-19-21.png',
+            image: 'https://i.ibb.co/TMSZ4n7L/MEF-AAP-027-BAP-2025-08-03-13-47-01.png',
             description: '',
             location: {
                 center: [28.947,41.000],
